@@ -1,0 +1,12 @@
+[package]
+name = "llm-gateway"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Pure std only — no external crates needed for the MVP.
+# When you scale, add: tokio, hyper, serde_json, rusqlite
+
+[profile.release]
+opt-level = 3
+lto = true
